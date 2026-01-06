@@ -1,0 +1,19 @@
+package com.DSInterviewQuestions;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class FindItineraryFromTickets {
+	/**
+	 * Find Itinerary from Tickets Input "Chennai" -> "Bengaluru" "Mumbai" ->"Delhi"
+	 * "Goa" -> "Chennai" "Delhi" -> "Goa"
+	 * 
+	 * output: Mumbai->Delhi->goa->chennai->Bengaluru
+	 **/
+	public static void main(String[] args) {
+		HashMap<String, String> map = new HashMap<String, String>(
+				Map.of("Chennai", "Bengaluru", "Mumbai", "Delhi", "Goa", "Chennai", "Delhi", "Goa"));
+		System.out.println(map);
+	}
+
+}

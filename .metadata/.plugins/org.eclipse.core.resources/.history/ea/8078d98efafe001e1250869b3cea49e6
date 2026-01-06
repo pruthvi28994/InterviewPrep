@@ -1,0 +1,19 @@
+package com.java8;
+
+public class ThreadDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
+
+class SampleRunnable implements Runnable {
+
+	@Override
+	public void run() {
+		System.out.println(" Calling Runnable Thread :"+Thread.currentThread());
+	}
+	
+}

@@ -1,0 +1,16 @@
+package com.java8;
+
+public class ExampleDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
+abstract class demoAbstract{
+	abstract void print();
+}
+interface demoInterface {
+	void print();
+}

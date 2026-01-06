@@ -1,0 +1,32 @@
+package com.java8;
+
+public class StaticFinal {
+
+	static Integer number = null;
+	
+	static {
+		
+		System.out.println("Static block gets executed ::: Only Static variables can be used  ");
+		number = 25;
+	}
+	
+	static void run() {
+		var name = "Pruthvi";
+		try {
+			var val = 100/0;
+			
+		}
+		catch(Exception e) {
+			e.printStackTrace();
+		}
+	}
+	
+	public static void main(String[] args) {
+		StaticFinal.run();
+	}
+
+}
+
+class staticClass {
+	
+}

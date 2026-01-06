@@ -1,0 +1,29 @@
+package com.DSInterviewQuestions;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.List;
+
+public class IntersectionOf2Array {
+	/**
+	 * Intersection Of 2 Arrays arr1 = {7,3,9} arr2 = {6,3,9,2,9,4}
+	 * output = {3,9}
+	 */
+	public static void main(String[] args) {
+		
+		usingCollection(new ArrayList<Integer>(List.of(7,3,9)), new ArrayList<Integer>(List.of(6,3,9,2,9,4)));
+	}
+	
+	public static void usingCollection(ArrayList<Integer> array1,ArrayList<Integer> array2) {
+		
+		var setValues = new HashSet<>(array1);
+		array2.stream().filter(ele->!setValues.add(ele)).forEach(System.out::println);
+	}
+	
+	public static void usingHashSet(ArrayList<Integer> array1,ArrayList<Integer> array2) {
+		
+	}
+
+}

@@ -1,0 +1,43 @@
+package com.java8;
+
+import java.util.Iterator;
+
+public class ThreadDemo {
+
+	public static void main(String[] args) throws InterruptedException {
+		var t1 = new Thread(new SampleRunnable());
+		var t2 = new Thread(new SampleRunnable());
+		var t3 = new Thread(new SampleRunnable());
+		
+		var T1 = new SampleThread();
+		var T2 = new SampleThread();
+		var T3 = new SampleThread();
+		
+		t1.start();
+		t1.wait(10000);
+		
+		t2.start();
+	}
+
+}
+
+class SampleRunnable implements Runnable {
+
+	@Override
+	public void run() {
+		for(int i=0;i<5;i++) {
+			System.out.println(" Calling Runnable Thread :"+Thread.currentThread());
+		}
+	}
+	
+}
+
+class SampleThread extends Thread {
+	
+	public void run() {
+		for(int i=0;i<5;i++) {
+			System.out.println("Calling Thread Extended Class :"+Thread.currentThread());
+		}
+		
+	}
+}

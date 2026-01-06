@@ -1,0 +1,18 @@
+package com.DSInterviewQuestions;
+
+public class FindItineraryFromTickets {
+	/**
+	 * Find Itinerary from Tickets Input 
+	 * "Chennai" -> "Bengaluru" 
+	 * "Mumbai" ->"Delhi" 
+	 * "Goa" -> "Chennai" 
+	 * "Delhi" -> "Goa"
+	 * 
+	 * output: Mumbai->Delhi->goa->chennai->Bengaluru
+	 **/
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

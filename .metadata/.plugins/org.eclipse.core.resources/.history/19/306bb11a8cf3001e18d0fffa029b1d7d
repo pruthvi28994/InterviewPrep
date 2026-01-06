@@ -1,0 +1,13 @@
+package com.java8;
+
+import java.util.Arrays;
+
+public class PrintDuplicate {
+
+	public static void main(String[] args) {
+		var tempArr = Arrays.asList(12,11,10,11,12,13,16,15);
+		
+		
+	}
+
+}

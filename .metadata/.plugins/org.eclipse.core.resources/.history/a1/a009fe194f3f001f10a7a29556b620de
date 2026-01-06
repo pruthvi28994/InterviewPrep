@@ -1,0 +1,13 @@
+package java8;
+
+import java.util.Collections;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
+
+public class InterviewQuestion5 {
+	public static void main(String[] args) {
+		//Reverse a String without using String in built function\
+		String str = "PRUTHVI";
+		System.out.println(Stream.of(str.split("")).sorted(Collections.reverseOrder()).toString());
+	}
+}

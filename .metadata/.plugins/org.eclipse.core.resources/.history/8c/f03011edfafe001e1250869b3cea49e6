@@ -1,0 +1,25 @@
+package com.java8;
+
+public class ThreadDemo {
+
+	public static void main(String[] args) {
+		
+	}
+
+}
+
+class SampleRunnable implements Runnable {
+
+	@Override
+	public void run() {
+		System.out.println(" Calling Runnable Thread :"+Thread.currentThread());
+	}
+	
+}
+
+class SampleThread extends Thread {
+	
+	public void run() {
+		System.out.println("Calling Thread Extended Class :"+Thread.currentThread());
+	}
+}

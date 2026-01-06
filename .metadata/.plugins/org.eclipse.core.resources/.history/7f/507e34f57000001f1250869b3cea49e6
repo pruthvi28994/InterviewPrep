@@ -1,0 +1,41 @@
+package com.java8;
+
+public class StaticFinal {
+
+	public static void main(String[] args) {
+		staticClass.run();
+		staticOverride.run();
+		staticOverride.run(10);
+	}
+
+}
+
+class staticClass {
+	static Integer number = null;
+
+	static {
+
+		System.out.println("Static block gets executed ::: Only Static variables can be used  ");
+		number = 25;
+	}
+
+	//Cannot override Static method
+	static void run() {
+		var name = "Pruthvi";
+		System.out.println("Parent Static method");
+	}
+	
+	static void run(Integer a) {
+		System.out.println("Overload Static Method");
+	}
+	
+	final void add(Integer a) {
+		System.out.println(a);
+	}
+}
+
+class staticOverride extends staticClass{
+	 static void run() {
+		System.out.println("OVerriding Static ");
+	}
+}

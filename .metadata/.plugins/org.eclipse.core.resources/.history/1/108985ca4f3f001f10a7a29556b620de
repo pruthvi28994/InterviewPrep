@@ -1,0 +1,17 @@
+package java8;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
+
+public class InterviewQuestion5 {
+	public static void main(String[] args) {
+		//Reverse a String without using String in built function\
+		String str = "PRUTHVI";
+		List<String> lstStr = Arrays.asList(str.split(""));
+		Collections.reverse(lstStr);
+		System.out.println(str);
+	}
+}

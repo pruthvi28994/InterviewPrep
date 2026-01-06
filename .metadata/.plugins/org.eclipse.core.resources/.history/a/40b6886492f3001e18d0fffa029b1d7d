@@ -1,0 +1,19 @@
+package com.java8;
+
+import java.util.stream.IntStream;
+
+public class isPrime {
+
+	public static void main(String[] args) {
+		
+		var stream = 
+		stream.forEach(System.out::println);
+		
+		
+	}
+	
+	Boolean isPrime(Integer number){
+		return IntStream.range(2, number).noneMatch(ele -> number%ele==0);
+	}
+
+}

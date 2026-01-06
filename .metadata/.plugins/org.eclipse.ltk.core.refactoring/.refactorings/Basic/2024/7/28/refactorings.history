@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;java8.Interview5&apos; to &apos;InterviewQuestion5&apos;&#x0D;&#x0A;- Original project: &apos;Basic&apos;&#x0D;&#x0A;- Original element: &apos;java8.Interview5&apos;&#x0D;&#x0A;- Renamed element: &apos;java8.InterviewQuestion5&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Interview5&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;java8{Interview5.java[Interview5" matchStrategy="1" name="InterviewQuestion5" qualified="false" references="true" similarDeclarations="false" stamp="1720679031970" textual="false" version="1.0"/>
+</session>

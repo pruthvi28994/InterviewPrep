@@ -1,0 +1,16 @@
+package com.java8;
+
+class Dummy {
+	public void foo() {
+		System.out.println("Temp Class");
+	}
+}
+public class DifferentWaysClassCreation {
+
+	public static void main(String[] args) throws ClassNotFoundException, InstantiationException, IllegalAccessException {
+		Class obj = Class.forName("Dummy");
+		Dummy dum = (Dummy) obj.newInstance();
+		dum.foo();
+	}
+
+}

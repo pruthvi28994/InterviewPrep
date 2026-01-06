@@ -1,0 +1,22 @@
+package com.java8;
+
+public class DifferentWaysClassCreation {
+
+	public static void main(String[] args) throws ClassNotFoundException {
+		try {
+			//Using Reflection In java
+		Dummy obj =(Dummy) Class.forName("com.java8.Dummy").newInstance();
+		obj.foo();
+		}
+		catch(Exception e) {
+			e.printStackTrace();
+		}
+	}
+
+}
+
+class Dummy {
+	public void foo() {
+		System.out.println("Temp Class");
+	}
+}

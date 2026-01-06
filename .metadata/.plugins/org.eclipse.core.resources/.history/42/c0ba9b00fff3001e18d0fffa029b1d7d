@@ -1,0 +1,19 @@
+package com.java8;
+
+import java.text.SimpleDateFormat;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.time.temporal.ChronoUnit;
+
+public class findAgeDifference {
+
+	public static void main(String[] args) {
+		Integer date = 19990101;
+		System.out.println(LocalDate.now());
+		LocalDate birthDate = LocalDate.parse(date.toString(),DateTimeFormatter.ofPattern("yyyy/mm/dd"));
+		System.out.println(ChronoUnit.YEARS.between(birthDate,LocalDate.now()));
+		
+	}
+
+}

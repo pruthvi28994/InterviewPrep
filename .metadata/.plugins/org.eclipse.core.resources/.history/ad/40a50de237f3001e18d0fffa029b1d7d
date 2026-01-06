@@ -1,0 +1,29 @@
+package com.java8;
+
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+public class StreamExample {
+
+	public static void main(String[] args) {
+		
+		ArrayList<Integer> tempArr = new ArrayList<>(List.of(15,7,11,10,4,22));
+		
+		Predicate<Integer> checkForEven = x -> x%2==0;
+		
+		tempArr.stream().filter(checkForEven).collect(Collectors.toList()).forEach(x-> System.out.println(x));
+		
+		
+		System.out.println(tempArr.stream().anyMatch(checkForEven));
+		
+		System.out.println(tempArr.stream().min((min1,min2)-> min1.compareTo(min2)).get());
+		
+		tempArr.stream().sorted((s1,s2)-> s1.compareTo(s2)).forEach(x-> System.out.println(x));
+		
+		
+		System.out.println(tempArr.stream().filter(i-> i>20).count());
+	}
+}
